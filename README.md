@@ -198,7 +198,4 @@ Inference Engine: ONNX Runtime
 Model: YOLOv8-based Face Detection
 
 ⸻
-![Face Detection](images/Face-dry.PNG)
-
-
 Documentation is based on the supplied source code. Model-specific behavior remains unverified until the actual ONNX model is inspected.
