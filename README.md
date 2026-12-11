@@ -3,7 +3,7 @@ OnnxFaceDetection
 A C# Windows Forms application for image-based face detection using ONNX Runtime and a YOLOv8-based face detection model.
 
 Application Preview
-
+![Face Detection](images/Face-dry.PNG)
 Illustrative interface showing face-detection bounding boxes and confidence scores. This is a visual concept, not an actual application benchmark.
 
 Project Overview
